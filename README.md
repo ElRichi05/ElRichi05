@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,72:222222,100:ffffff&height=140&section=header&text=Ricardo%20Hern%C3%A1ndez&fontColor=ffffff&fontSize=42&fontAlignY=42&desc=Tiendas%20en%20l%C3%ADnea%20completas%20%C2%B7%20El%20Salvador&descSize=16&descAlignY=72&descAlign=50" width="100%" alt="Ricardo Hernández · Tiendas en línea completas · El Salvador">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,72:222222,100:ffffff&height=140&section=header&text=Ricardo%20Hern%C3%A1ndez&fontColor=ffffff&fontSize=42&fontAlignY=42&desc=Tiendas%20en%20l%C3%ADnea%20completas%20%C2%B7%20El%20Salvador&descSize=16&descAlignY=72&descAlign=50" width="100%" alt="Ricardo Hernández · Tiendas en línea profesionales">
 
 ### SOBRE MÍ
 - Construyo tiendas en línea completas: catálogo, carrito, pedidos con stock real y panel de administración.
